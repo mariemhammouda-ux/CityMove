@@ -1,4 +1,5 @@
 # CityMove --- Application répartie de transport urbain
+Réalisé par Mariem Hammouda et Nour elhouda Hawem.
 
 **Projet universitaire · Java 8 · LSI3 --- Développement d'applications
 réparties**
